@@ -1,0 +1,33 @@
+<resources>
+
+    <string name="app_name">StudentRegistration</string>
+
+    <string-array name="programmes">
+        <item>Select Study Programme</item>
+        <item>Software Engineering</item>
+        <item>Computer Science</item>
+        <item>Information Technology</item>
+        <item>Business Information Technology</item>
+        <item>Education</item>
+    </string-array>
+
+    <string name="test_button">Test PHP Server Connection</string>
+    <string name="test_initial">Connecting to PHP server…</string>
+    <string name="connection_success">CONNECTION SUCCESSFUL!\n\nServer response:\n\n%1$s</string>
+    <string name="connection_failed">CONNECTION FAILED!\n\n%1$s</string>
+    <string name="student_manager">STUDENT MANAGER</string>
+    <string name="welcome">Welcome!</string>
+    <string name="dashboard_description">Manage your student records easily.</string>
+    <string name="dashboard_overview">Dashboard Overview</string>
+    <string name="total_students">TOTAL STUDENTS</string>
+    <string name="new_registrations">REGISTERED TODAY</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="register_student">Register New Student</string>
+    <string name="view_students">View Registered Students</string>
+    <string name="search_students">Search Students</string>
+    <string name="zero">0</string>
+    <string name="recent_registrations">Recent Registrations</string>
+    <string name="no_recent_students">No student registrations available.</string>
+    <string name="view_all_students">View All Students</string>
+
+</resources>
